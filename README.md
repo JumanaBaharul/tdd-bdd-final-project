@@ -1,14 +1,12 @@
-# TDD / BDD Final Project Template
+# Product service tests
 
-This repository contains the template to be used for the Final Project for the Coursera course **Introduction to TDD/BDD**.
+IBM Introduction to TDD/BDD coursework. The project pairs API and model tests with behavior scenarios for the product service.
 
-## Usage
-
-This repository is to be used as a template to create your own repository in your own GitHub account. No need to Fork it as it has been set up as a Template. This will avoid confusion when making Pull Requests in the future.
-
-From the GitHub **Code** page, press the green **Use this template** button to create your own repository from this template. 
-
-Name your repo: `tdd-bdd-final-project`.
+| Layer | Entry point |
+| --- | --- |
+| Data model | [Model tests](tests/test_models.py) |
+| HTTP interface | [Routes](service/routes.py) and [route tests](tests/test_routes.py) |
+| User behavior | [Product scenarios](features/products.feature) and [step definitions](features/steps) |
 
 ## Setup
 
@@ -23,20 +21,6 @@ Then you must exit the shell and start a new one for the Python virtual environm
 ```bash
 exit
 ```
-
-## Tasks
-
-In this project you will use good Test Driven Development (TDD) and Behavior Driven Development (BDD) techniques to write TDD test cases, BDD scenarios, and code, updating the following files:
-
-```bash
-tests/test_models.py
-tests/test_routes.py
-service/routes.py
-features/products.feature
-features/steps/load_steps.py
-```
-
-You will be given partial implementations in each of these files to get you started. Use those implementations as examples of the code you should write.
 
 ## License
 
